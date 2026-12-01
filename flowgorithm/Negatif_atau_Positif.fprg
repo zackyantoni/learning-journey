@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Negatif_atau_Positif"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-13 08:42:19 PM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMDktMTM7MDg6MzE6NTcgUE07MjA3MA=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMDktMTM7MDg6NDI6MTkgUE07MjsyMTc5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <if expression="n &gt; 0">
+                <then>
+                    <output expression="&quot;Positif&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Negatif&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

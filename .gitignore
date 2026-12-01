@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+tempCodeRunnerFile.py
+
+# data hasil program, bukan kode
+data.txt
+data_*.txt
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/

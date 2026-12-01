@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="seleksi bangunan"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-16 07:11:21 PM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMTAtMTM7MTE6NTU6MDggQU07MjA0Mw=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMTAtMTY7MDc6MTE6MjEgUE07OTsyMTY5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, PilihBangunDatar, PilihBangunRuang, pilihan, subPilihan, n" type="Integer" array="False" size=""/>
+            <declare name="alas, tinggi, sisiMiring, luas, keliling, a, b, t, sisi, apotema, r, luasAlas, sisiTegak, luasPermukaan, volume" type="Real" array="False" size=""/>
+            <declare name="nama, namaRuang, ukuranDatar, ukuranRuang, jenisLimas" type="String" array="False" size=""/>
+            <output expression="&quot;SELAMAT DATANG DI PROGRAM HITUNG BANGUN DATAR&quot;" newline="True"/>
+            <for variable="i" start="1" end="80" direction="inc" step="1">
+                <output expression="&quot;=&quot;" newline="False"/>
+            </for>
+            <output expression="&quot;&quot;" newline="True"/>
+            <output expression="&quot;A. Bangun Datar&quot;" newline="True"/>
+            <output expression="&quot;   1. Jajar Genjang&quot;" newline="True"/>
+            <output expression="&quot;   2. Trapesium&quot;" newline="True"/>
+            <output expression="&quot;   3. Persegi Lima&quot;" newline="True"/>
+            <output expression="&quot;Nomor Bangun Datar yang dipilih :&quot;" newline="False"/>
+            <input variable="PilihBangunDatar"/>
+            <while expression="PilihBangunDatar &lt; 1 OR PilihBangunDatar &gt; 3">
+                <output expression="&quot;Tolong Pilih Nomor Bangun Datar antara no 1 sampai 3&quot;" newline="True"/>
+                <output expression="&quot;Nomor Bangun Datar yang dipilih :&quot;" newline="False"/>
+                <input variable="PilihBangunDatar"/>
+            </while>
+            <if expression="PilihBangundatar == 1">
+                <then>
+                    <assign variable="nama" expression="&quot;Jajar Genjang&quot;"/>
+                    <output expression="&quot;Masukkan alas :&quot;" newline="False"/>
+                    <input variable="alas"/>
+                    <output expression="&quot;Masukkan tinggi :&quot;" newline="False"/>
+                    <input variable="tinggi"/>
+                    <output expression="&quot;Masukkan sisi miring :&quot;" newline="False"/>
+                    <input variable="sisiMiring"/>
+                    <assign variable="luas" expression="alas * tinggi"/>
+                    <assign variable="keliling" expression="2 * (alas + sisiMiring)"/>
+                    <assign variable="ukuranDatar" expression="&quot;alas = &quot; &amp; alas &amp; &quot;, tinggi = &quot; &amp; tinggi &amp; &quot;, sisi miring = &quot; &amp; sisiMiring"/>
+                </then>
+                <else>
+                    <if expression="PilihBangunDatar == 2">
+                        <then>
+                            <output expression="&quot;Pilih Jenis Trapesium :&quot;" newline="True"/>
+                            <output expression="&quot;1. Beraturan&quot;" newline="True"/>
+                            <output expression="&quot;2. Tak Beraturan&quot;" newline="True"/>
+                            <output expression="&quot;Masukkan Pilihan: &quot;" newline="False"/>
+                            <input variable="pilihan"/>
+                            <while expression="pilihan &lt; 1 OR pilihan &gt; 2">
+                                <output expression="&quot;Pilihan Tidak Valid!&quot;" newline="True"/>
+                                <output expression="&quot;Masukkan pilihan nomor 1 atau 2&quot;" newline="True"/>
+                                <output expression="&quot;Masukkan Pilihan: &quot;" newline="False"/>
+                                <input variable="pilihan"/>
+                            </while>
+                            <if expression="pilihan == 1">
+                                <then>
+                                    <assign variable="nama" expression="&quot;Trapesium Beraturan&quot;"/>
+                                </then>
+                                <else>
+                                    <assign variable="nama" expression="&quot;Trapesium Tak Beraturan&quot;"/>
+                                </else>
+                            </if>
+                            <output expression="&quot;Anda memilih Jenis &quot; &amp; nama" newline="True"/>
+                            <output expression="&quot;Masukkan sisi sejajar atas (a) :&quot;" newline="False"/>
+                            <input variable="a"/>
+                            <output expression="&quot;Masukkan sisi sejajar bawah (b) :&quot;" newline="False"/>
+                            <input variable="b"/>
+                            <output expression="&quot;Masukkan tinggi (t) :&quot;" newline="False"/>
+                            <input variable="t"/>
+                            <output expression="&quot;Masukkan sisi miring :&quot;" newline="False"/>
+                            <input variable="sisiMiring"/>
+                            <if expression="pilihan == 1">
+                                <then>
+                                    <assign variable="nama" expression="&quot;Trapesium Beraturan&quot;"/>
+                                    <assign variable="Luas" expression="(a + b)/ 2 * t"/>
+                                    <assign variable="keliling" expression="a + b + 2 * sisiMiring"/>
+                                    <assign variable="ukuranDatar" expression="&quot;a : &quot; &amp; a &amp; &quot;, b : &quot; &amp; b &amp; &quot;, tinggi : &quot; &amp; t &amp; &quot;, sisi miring (kiri =kanan) : &quot; &amp; sisiMiring"/>
+                                </then>
+                                <else>
+                                    <assign variable="nama" expression="&quot;Trapesium Tak Beraturan&quot;"/>
+                                    <assign variable="luas" expression="(a+b) / 2 * t"/>
+                                    <assign variable="keliling" expression="a + b + t + sisiMiring"/>
+                                    <assign variable="ukuranDatar" expression="&quot;a : &quot; &amp; a &amp; &quot;, b : &quot; &amp; b &amp; &quot;, tinggi : &quot; &amp; t &amp; &quot;, sisi miring : &quot; &amp; sisiMiring"/>
+                                </else>
+                            </if>
+                        </then>
+                        <else>
+                            <if expression="PilihBangunDatar == 3">
+                                <then>
+                                    <assign variable="nama" expression="&quot;Persegi Lima&quot;"/>
+                                    <output expression="&quot;Masukkan panjang sisi :&quot;" newline="False"/>
+                                    <input variable="sisi"/>
+                                    <output expression="&quot;Masukkan apotema :&quot;" newline="False"/>
+                                    <input variable="apotema"/>
+                                    <assign variable="luas" expression="5  / 2 * sisi * apotema"/>
+                                    <assign variable="keliling" expression="5 * sisi"/>
+                                </then>
+                                <else/>
+                            </if>
+                            <assign variable="ukuranDatar" expression="&quot;sisi : &quot; &amp; sisi&amp; &quot;, apotema : &quot; &amp; apotema"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="&quot;SELAMAT DATANG DI PROGRAM HITUNG BANGUN RUANG&quot;" newline="True"/>
+            <for variable="i" start="1" end="39" direction="inc" step="1">
+                <output expression="&quot;=&quot;" newline="False"/>
+            </for>
+            <output expression="&quot;&quot;" newline="True"/>
+            <output expression="&quot;B. Bangun Ruang&quot;" newline="True"/>
+            <output expression="&quot;   1. Kubus&quot;" newline="True"/>
+            <output expression="&quot;   2. Tabung&quot;" newline="True"/>
+            <output expression="&quot;   3. Limas (Segi Empat, Segi Lima, Segi Enam)&quot;" newline="True"/>
+            <output expression="&quot;Nomor Bangun Ruang yang dipilih :&quot;" newline="False"/>
+            <input variable="PilihBangunRuang"/>
+            <while expression="PilihBangunRuang &lt; 1 OR PilihBangunRuang &gt; 3">
+                <output expression="&quot;Tolong Pilih Nomor Bangun Ruang antara no 1 sampai 3&quot;" newline="True"/>
+                <output expression="&quot;Nomor Bangun Ruang yang dipilih :&quot;" newline="False"/>
+                <input variable="PilihBangunRuang"/>
+            </while>
+            <if expression="PilihBangunRuang == 1">
+                <then>
+                    <assign variable="namaRuang" expression="&quot;Kubus&quot;"/>
+                    <output expression="&quot;Masukkan panjang sisi :&quot;" newline="False"/>
+                    <input variable="sisi"/>
+                    <assign variable="luasPermukaan" expression="6 * sisi * sisi"/>
+                    <assign variable="volume" expression="sisi * sisi * sisi"/>
+                    <assign variable="ukuranRuang" expression="&quot;sisi : &quot; &amp; sisi"/>
+                </then>
+                <else>
+                    <if expression="PilihBangunRuang == 2">
+                        <then>
+                            <assign variable="namaRuang" expression="&quot;Tabung&quot;"/>
+                            <output expression="&quot;Masukkan jari jari(r): &quot;" newline="False"/>
+                            <input variable="r"/>
+                            <output expression="&quot;Masukkan tinggi :&quot;" newline="False"/>
+                            <input variable="t"/>
+                            <assign variable="luasPermukaan" expression="2 * pi * r * (r+t)"/>
+                            <assign variable="volume" expression="pi * r * r * t"/>
+                            <assign variable="ukuranRuang" expression="&quot;jari-jari : &quot; &amp; r &amp; &quot;, tinggi : &quot; &amp; t"/>
+                        </then>
+                        <else>
+                            <if expression="PilihBangunRuang == 3">
+                                <then>
+                                    <output expression="&quot;Pilih Jenis Limas :&quot;" newline="True"/>
+                                    <output expression="&quot;   1. Segi Empat&quot;" newline="True"/>
+                                    <output expression="&quot;   2. Segi Lima&quot;" newline="True"/>
+                                    <output expression="&quot;   3. Segi Enam&quot;" newline="True"/>
+                                    <output expression="&quot;Masukkan Pilihan :&quot;" newline="False"/>
+                                    <input variable="subPilihan"/>
+                                    <while expression="subPilihan &lt;1 OR subPIlihan &gt;3">
+                                        <output expression="&quot;Pilihan Tidak Valid!&quot;" newline="True"/>
+                                        <output expression="&quot;Masukkan pilihan 1,2, atau 3.&quot;" newline="True"/>
+                                        <output expression="&quot;Masukkan Pilihan :&quot;" newline="False"/>
+                                        <input variable="subPilihan"/>
+                                    </while>
+                                    <if expression="subPilihan == 1">
+                                        <then>
+                                            <assign variable="n" expression="4"/>
+                                            <assign variable="jenisLimas" expression="&quot;Segi Empat&quot;"/>
+                                        </then>
+                                        <else>
+                                            <if expression="subPilihan == 2">
+                                                <then>
+                                                    <assign variable="n" expression="5"/>
+                                                    <assign variable="jenisLimas" expression="&quot;Segi Lima&quot;"/>
+                                                </then>
+                                                <else>
+                                                    <assign variable="n" expression="6"/>
+                                                    <assign variable="jenisLimas" expression="&quot;Segi Enam&quot;"/>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                    <output expression="&quot;Anda memilih Limas &quot; &amp; jenisLimas" newline="True"/>
+                                    <output expression="&quot;Masukkan panjang sisi alas :&quot;" newline="False"/>
+                                    <input variable="sisi"/>
+                                    <output expression="&quot;Masukkan tinggi limas :&quot;" newline="False"/>
+                                    <input variable="t"/>
+                                    <assign variable="apotema" expression="sisi / (2 * Tan(pi / n ))"/>
+                                    <assign variable="luasAlas" expression="n * sisi * apotema / 2"/>
+                                    <assign variable="sisiTegak" expression="Sqrt(t*t + apotema*apotema)"/>
+                                    <assign variable="luasPermukaan" expression="luasAlas + n * sisi * sisiTegak / 2"/>
+                                    <assign variable="volume" expression="luasAlas * t / 3"/>
+                                    <assign variable="namaRuang" expression="&quot;Limas Segi &quot; &amp; n"/>
+                                    <assign variable="ukuranRuang" expression="&quot;sisi alas : &quot; &amp; sisi &amp; &quot;, tinggi : &quot; &amp; t &amp; &quot;, jumlah sisi alas : &quot; &amp; n"/>
+                                </then>
+                                <else/>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="&quot;Anda memilih bangun datar&quot;" newline="True"/>
+            <output expression="&quot;   Nama Bangun : &quot; &amp; nama" newline="True"/>
+            <output expression="&quot;   Ukuran : &quot; &amp; ukuranDatar" newline="True"/>
+            <output expression="&quot;   Luas: &quot; &amp; luas" newline="True"/>
+            <output expression="&quot;   Keliling: &quot; &amp; keliling" newline="True"/>
+            <for variable="i" start="1" end="80" direction="inc" step="1">
+                <output expression="&quot;=&quot;" newline="False"/>
+            </for>
+            <output expression="&quot;&quot;" newline="True"/>
+            <output expression="&quot;Anda memilih Bangun Ruang&quot;" newline="True"/>
+            <output expression="&quot;   Nama Bangun : &quot; &amp; namaRuang" newline="True"/>
+            <output expression="&quot;   Ukuran : &quot; &amp; ukuranRuang" newline="True"/>
+            <output expression="&quot;   Luas Permukaan : &quot; &amp; luasPermukaan" newline="True"/>
+            <output expression="&quot;   Volume Bangun : &quot; &amp; volume" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

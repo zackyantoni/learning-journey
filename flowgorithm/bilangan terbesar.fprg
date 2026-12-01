@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="bilangan terbesar"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-08-27 06:37:17 PM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMDgtMjc7MDY6MjM6MzcgUE07MjA3MQ=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMDgtMjc7MDY6Mzc6MTcgUE07MTsyMTgy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <if expression="a &gt; b">
+                <then>
+                    <output expression="b &amp; &quot; lebih besar dari &quot; &amp; a" newline="True"/>
+                </then>
+                <else>
+                    <output expression="a &amp; &quot; lebih besar dari &quot; &amp; b" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="gaji bersih"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-23 11:58:11 AM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMDktMjM7MTE6NDM6MTUgQU07MjA0Nw=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMDktMjM7MTE6NTg6MTEgQU07MTsyMTU3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="karyawan" type="String" array="False" size=""/>
+            <declare name="gapok, gaji, gbersih" type="Real" array="False" size=""/>
+            <output expression="&quot;nama karyawan :&quot;" newline="True"/>
+            <input variable="karyawan"/>
+            <output expression="&quot;jumlah gaji pokok :&quot;" newline="True"/>
+            <input variable="gapok"/>
+            <assign variable="gaji" expression="gapok+(gapok*0.2)"/>
+            <output expression="&quot; nama sales :&quot; &amp; karyawan&#13;&#10;&#13;&#10;&amp;&quot; gaji pokok :&quot; &amp; gapok&#13;&#10;&#13;&#10;&amp;&quot; gaji bersih :&quot; &amp;(gaji-(gaji*0.15))" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

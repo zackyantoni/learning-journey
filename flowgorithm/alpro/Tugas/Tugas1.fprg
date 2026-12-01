@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="for i nilai di atas atau bawah 100"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-05 06:42:15 AM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMTAtMDU7MDY6MTc6MDAgQU07MjAzOA=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMTAtMDU7MDY6NDI6MTUgQU07MTsyMTUw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, nilai, jumlah" type="Integer" array="False" size=""/>
+            <assign variable="jumlah" expression="0"/>
+            <for variable="i" start="1" end="7" direction="inc" step="1">
+                <output expression="&quot;Masukkan Jumlah nilai ke&quot; &amp; i &amp;&quot;=&quot;" newline="True"/>
+                <input variable="nilai"/>
+                <assign variable="jumlah" expression="jumlah + nilai"/>
+            </for>
+            <output expression="&quot;Jumlah semua nilai = &quot; &amp; jumlah" newline="True"/>
+            <if expression="jumlah &gt; 100">
+                <then>
+                    <output expression="&quot;Jumlah lebih dari 100&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="jumlah &lt; 100">
+                        <then>
+                            <output expression="&quot;Jumlah kurang dari 100&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Jumlah semua nilai tepat 100&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

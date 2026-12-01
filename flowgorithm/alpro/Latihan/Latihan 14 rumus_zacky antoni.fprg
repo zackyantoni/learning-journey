@@ -1,0 +1,223 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="14 soal rumus"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-17 02:00:49 PM"/>
+        <attribute name="created" value="dXNlcjtQQzsyMDI2LTEwLTE2OzEwOjAwOjAwIEFNOzIwNDM="/>
+        <attribute name="edited" value="dXNlcjtQQzsyMDI2LTEwLTE2OzEwOjAwOjAwIEFNOzIwNDM="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMTAtMTc7MDI6MDA6NDkgUE07MjsyMTY2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, pilihan" type="Integer" array="False" size=""/>
+            <declare name="luas, alas, lebar, volume, diagonalRuang, totalBayar, banyakBarang, hadir, seluruh, totalBelanja, kehadiran, tugas, nilaiUTS, nilaiUAS, kecepatan, menit, jarak" type="Real" array="False" size=""/>
+            <declare name="diameter, tinggi, sisi, panjang, harga, persenHadir, persenDiskon, rusuk, diagBidang, diagRuang, nilaiAkhir" type="Real" array="False" size=""/>
+            <declare name="lanjut" type="String" array="False" size=""/>
+            <assign variable="lanjut" expression="&quot;Y&quot;"/>
+            <while expression="lanjut == &quot;Y&quot; OR lanjut == &quot;y&quot;">
+                <output expression="&quot;PROGRAM HITUNG 14 SOAL RUMUS&quot;" newline="True"/>
+                <for variable="i" start="1" end="39" direction="inc" step="1">
+                    <output expression="&quot;=&quot;" newline="False"/>
+                </for>
+                <output expression="&quot;&quot;" newline="True"/>
+                <output expression="&quot;DAFTAR SOAL :&quot;" newline="True"/>
+                <output expression="&quot;    1. Diameter Lingkaran (diketahui Luas)&quot;" newline="True"/>
+                <output expression="&quot;    2. Tinggi Segitiga (diketahui Luas &amp; Alas)&quot;" newline="True"/>
+                <output expression="&quot;    3. Panjang Sisi Segitiga Sama Sisi (diketahui Luas)&quot;" newline="True"/>
+                <output expression="&quot;    4. Panjang Sisi Persegi (diketahui Luas)&quot;" newline="True"/>
+                <output expression="&quot;    5. Panjang Persegi Panjang (diketahui Luas &amp; Lebar)&quot;" newline="True"/>
+                <output expression="&quot;    6. Harga Satuan Barang (diketahui Total Bayar &amp; Banyak Barang)&quot;" newline="True"/>
+                <output expression="&quot;    7. Prosentase Mahasiswa yang Hadir&quot;" newline="True"/>
+                <output expression="&quot;    8. Prosentase Diskon (diketahui Total Bayar &amp; Total Belanja)&quot;" newline="True"/>
+                <output expression="&quot;    9. Panjang Rusuk Kubus (diketahui Volume)&quot;" newline="True"/>
+                <output expression="&quot;   10. Panjang Rusuk Kubus (diketahui Diagonal Ruang)&quot;" newline="True"/>
+                <output expression="&quot;   11. Panjang Diagonal Rusuk Kubus (diketahui Volume)&quot;" newline="True"/>
+                <output expression="&quot;   12. Nilai Akhir Mata Kuliah&quot;" newline="True"/>
+                <output expression="&quot;   13. Jarak Tempuh dalam Meter (diketahui Kecepatan &amp; Waktu)&quot;" newline="True"/>
+                <output expression="&quot;   14. Kecepatan dalam KM/Jam (diketahui Jarak &amp; Waktu)&quot;" newline="True"/>
+                <output expression="&quot;Pilih nomor soal (1-14) : &quot;" newline="False"/>
+                <input variable="pilihan"/>
+                <while expression="pilihan &lt; 1 OR pilihan &gt; 14">
+                    <output expression="&quot;Pilihan tidak valid! Masukkan angka 1 sampai 14.&quot;" newline="True"/>
+                    <output expression="&quot;Pilih nomor soal (1-14) : &quot;" newline="False"/>
+                    <input variable="pilihan"/>
+                </while>
+                <if expression="pilihan == 1">
+                    <then>
+                        <output expression="&quot;Masukkan luas lingkaran : &quot;" newline="False"/>
+                        <input variable="luas"/>
+                        <assign variable="diameter" expression="2 * Sqrt(luas / pi)"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Diameter lingkaran = &quot; &amp; diameter" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 2">
+                    <then>
+                        <output expression="&quot;Masukkan luas segitiga : &quot;" newline="False"/>
+                        <input variable="luas"/>
+                        <output expression="&quot;Masukkan alas segitiga : &quot;" newline="False"/>
+                        <input variable="alas"/>
+                        <assign variable="tinggi" expression="2 * luas / alas"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Tinggi segitiga = &quot; &amp; tinggi" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 3">
+                    <then>
+                        <output expression="&quot;Masukkan luas segitiga sama sisi : &quot;" newline="False"/>
+                        <input variable="luas"/>
+                        <assign variable="sisi" expression="Sqrt(4 * luas / Sqrt(3))"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Panjang sisi segitiga sama sisi = &quot; &amp; sisi" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 4">
+                    <then>
+                        <output expression="&quot;Masukkan luas persegi : &quot;" newline="False"/>
+                        <input variable="luas"/>
+                        <assign variable="sisi" expression="Sqrt(luas)"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Panjang sisi persegi = &quot; &amp; sisi" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 5">
+                    <then>
+                        <output expression="&quot;Masukkan luas persegi panjang : &quot;" newline="False"/>
+                        <input variable="luas"/>
+                        <output expression="&quot;Masukkan lebar persegi panjang : &quot;" newline="False"/>
+                        <input variable="lebar"/>
+                        <assign variable="panjang" expression="luas / lebar"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Panjang persegi panjang = &quot; &amp; panjang" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 6">
+                    <then>
+                        <output expression="&quot;Masukkan total bayar : &quot;" newline="False"/>
+                        <input variable="totalBayar"/>
+                        <output expression="&quot;Masukkan banyak barang : &quot;" newline="False"/>
+                        <input variable="banyakBarang"/>
+                        <assign variable="harga" expression="totalBayar / banyakBarang"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Harga satu barang = &quot; &amp; harga" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 7">
+                    <then>
+                        <output expression="&quot;Masukkan banyak mahasiswa yang hadir : &quot;" newline="False"/>
+                        <input variable="hadir"/>
+                        <output expression="&quot;Masukkan banyak seluruh mahasiswa : &quot;" newline="False"/>
+                        <input variable="seluruh"/>
+                        <assign variable="persenHadir" expression="hadir / seluruh * 100"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Prosentase mahasiswa yang hadir = &quot; &amp; persenHadir &amp; &quot; %&quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 8">
+                    <then>
+                        <output expression="&quot;Masukkan total bayar : &quot;" newline="False"/>
+                        <input variable="totalBayar"/>
+                        <output expression="&quot;Masukkan total belanja : &quot;" newline="False"/>
+                        <input variable="totalBelanja"/>
+                        <assign variable="persenDiskon" expression="(totalBelanja - totalBayar) / totalBelanja * 100"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Prosentase diskon = &quot; &amp; persenDiskon &amp; &quot; %&quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 9">
+                    <then>
+                        <output expression="&quot;Masukkan volume kubus : &quot;" newline="False"/>
+                        <input variable="volume"/>
+                        <assign variable="rusuk" expression="volume ^ (1 / 3)"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Panjang rusuk kubus = &quot; &amp; rusuk" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 10">
+                    <then>
+                        <output expression="&quot;Masukkan diagonal ruang kubus : &quot;" newline="False"/>
+                        <input variable="diagonalRuang"/>
+                        <assign variable="rusuk" expression="diagonalRuang / Sqrt(3)"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Panjang rusuk kubus = &quot; &amp; rusuk" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 11">
+                    <then>
+                        <output expression="&quot;Masukkan volume kubus : &quot;" newline="False"/>
+                        <input variable="volume"/>
+                        <assign variable="rusuk" expression="volume ^ (1 / 3)"/>
+                        <assign variable="diagBidang" expression="rusuk * Sqrt(2)"/>
+                        <assign variable="diagRuang" expression="rusuk * Sqrt(3)"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Panjang rusuk kubus = &quot; &amp; rusuk" newline="True"/>
+                        <output expression="&quot;   Panjang diagonal bidang = &quot; &amp; diagBidang" newline="True"/>
+                        <output expression="&quot;   Panjang diagonal ruang = &quot; &amp; diagRuang" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 12">
+                    <then>
+                        <output expression="&quot;Masukkan prosentase kehadiran (P) : &quot;" newline="False"/>
+                        <input variable="kehadiran"/>
+                        <output expression="&quot;Masukkan nilai tugas (T) : &quot;" newline="False"/>
+                        <input variable="tugas"/>
+                        <output expression="&quot;Masukkan nilai UTS (NT) : &quot;" newline="False"/>
+                        <input variable="nilaiUTS"/>
+                        <output expression="&quot;Masukkan nilai UAS (NS) : &quot;" newline="False"/>
+                        <input variable="nilaiUAS"/>
+                        <assign variable="nilaiAkhir" expression="(kehadiran + 2 * tugas + 3 * nilaiUTS + 4 * nilaiUAS) / 10"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Nilai akhir = &quot; &amp; nilaiAkhir" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 13">
+                    <then>
+                        <output expression="&quot;Masukkan kecepatan (km/jam) : &quot;" newline="False"/>
+                        <input variable="kecepatan"/>
+                        <output expression="&quot;Masukkan waktu tempuh (menit) : &quot;" newline="False"/>
+                        <input variable="menit"/>
+                        <assign variable="jarak" expression="kecepatan * 1000 * menit / 60"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Jarak tempuh = &quot; &amp; jarak &amp; &quot; meter&quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <if expression="pilihan == 14">
+                    <then>
+                        <output expression="&quot;Masukkan jarak tempuh (meter) : &quot;" newline="False"/>
+                        <input variable="jarak"/>
+                        <output expression="&quot;Masukkan waktu tempuh (menit) : &quot;" newline="False"/>
+                        <input variable="menit"/>
+                        <assign variable="kecepatan" expression="(jarak / 1000) / (menit / 60)"/>
+                        <output expression="&quot;HASIL :&quot;" newline="True"/>
+                        <output expression="&quot;   Kecepatan = &quot; &amp; kecepatan &amp; &quot; km/jam&quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <output expression="&quot;Apakah ingin menghitung soal lain? (Y/N) : &quot;" newline="False"/>
+                <input variable="lanjut"/>
+                <while expression="lanjut != &quot;Y&quot; AND lanjut != &quot;y&quot; AND lanjut != &quot;N&quot; AND lanjut != &quot;n&quot;">
+                    <output expression="&quot;Pilihan tidak valid! Ketik Y atau N.&quot;" newline="True"/>
+                    <output expression="&quot;Apakah ingin menghitung soal lain? (Y/N) : &quot;" newline="False"/>
+                    <input variable="lanjut"/>
+                </while>
+            </while>
+            <output expression="&quot;Terima kasih, program selesai.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

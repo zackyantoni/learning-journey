@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="array 1d"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-11 10:51:54 AM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMTEtMTE7MTA6MjY6MjggQU07MjA0MQ=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMTEtMTE7MTA6NTE6NTQgQU07MTsyMTQ2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="data" type="Integer" array="True" size="9"/>
+            <declare name="a, b, c" type="Integer" array="False" size=""/>
+            <for variable="a" start="0" end="2" direction="inc" step="1">
+                <for variable="b" start="0" end="2" direction="inc" step="1">
+                    <assign variable="c" expression="(3*a)+ b"/>
+                    <output expression="&quot;DATA &quot;&amp;a&amp;&quot;,&quot;&amp;b" newline="True"/>
+                    <input variable="data[c]"/>
+                </for>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

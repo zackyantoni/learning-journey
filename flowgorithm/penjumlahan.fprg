@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="penjumlahan"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-06 07:07:28 PM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMDktMDY7MDY6NTM6NTkgUE07MjA3Ng=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMDktMDY7MDc6MDc6MjggUE07MTsyMTgw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="hasil" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <assign variable="hasil" expression="a + b"/>
+            <output expression="hasil" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

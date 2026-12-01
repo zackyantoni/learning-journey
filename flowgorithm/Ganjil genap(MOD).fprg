@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Ganjil genap(MOD)"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-08-21 08:06:28 PM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMDgtMjE7MDc6NTE6NTIgUE07MjA2NA=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMDgtMjE7MDg6MDY6MjggUE07MTsyMTc2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="sisa" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="sisa" expression="n MOD 2"/>
+            <if expression="sisa = 0">
+                <then>
+                    <output expression="&quot;Genap&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Ganjil&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

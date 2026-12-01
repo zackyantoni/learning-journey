@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Penjumlahan Matriks 3x4"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value="Mencetak dan menjumlahkan matriks A dan B berukuran 3x4"/>
+        <attribute name="saved" value="2026-11-11 11:21:14 AM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMTEtMTE7MTE6MDk6NDUgQU07MjA0Mg=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMTEtMTE7MTE6MjE6MTQgQU07MTsyMTQw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="A, B, C" type="Integer" array="True" size="12"/>
+            <declare name="i, j, indeks" type="Integer" array="False" size=""/>
+            <declare name="barisTeks" type="String" array="False" size=""/>
+            <for variable="i" start="0" end="2" direction="inc" step="1">
+                <for variable="j" start="0" end="3" direction="inc" step="1">
+                    <assign variable="indeks" expression="(i * 4) + j"/>
+                    <output expression="&quot;Masukkan elemen A[&quot; &amp; i &amp; &quot;][&quot; &amp; j &amp; &quot;]:&quot;" newline="True"/>
+                    <input variable="A[indeks]"/>
+                    <output expression="&quot;Masukkan elemen B[&quot; &amp; i &amp; &quot;][&quot; &amp; j &amp; &quot;]:&quot;" newline="True"/>
+                    <input variable="B[indeks]"/>
+                    <assign variable="C[indeks]" expression="A[indeks] + B[indeks]"/>
+                </for>
+            </for>
+            <output expression="&quot;=== MATRIKS A (3x4) ===&quot;" newline="True"/>
+            <for variable="i" start="0" end="2" direction="inc" step="1">
+                <assign variable="barisTeks" expression="&quot;&quot;"/>
+                <for variable="j" start="0" end="3" direction="inc" step="1">
+                    <assign variable="indeks" expression="(i * 4) + j"/>
+                    <assign variable="barisTeks" expression="barisTeks &amp; ToString(A[indeks]) &amp; &quot;   &quot;"/>
+                </for>
+                <output expression="barisTeks" newline="True"/>
+            </for>
+            <output expression="&quot;=== MATRIKS B (3x4) ===&quot;" newline="True"/>
+            <for variable="i" start="0" end="2" direction="inc" step="1">
+                <assign variable="barisTeks" expression="&quot;&quot;"/>
+                <for variable="j" start="0" end="3" direction="inc" step="1">
+                    <assign variable="indeks" expression="(i * 4) + j"/>
+                    <assign variable="barisTeks" expression="barisTeks &amp; ToString(B[indeks]) &amp; &quot;   &quot;"/>
+                </for>
+                <output expression="barisTeks" newline="True"/>
+            </for>
+            <output expression="&quot;=== HASIL PENJUMLAHAN MATRIKS A + B ===&quot;" newline="True"/>
+            <for variable="i" start="0" end="2" direction="inc" step="1">
+                <assign variable="barisTeks" expression="&quot;&quot;"/>
+                <for variable="j" start="0" end="3" direction="inc" step="1">
+                    <assign variable="indeks" expression="(i * 4) + j"/>
+                    <assign variable="barisTeks" expression="barisTeks &amp; ToString(C[indeks]) &amp; &quot;   &quot;"/>
+                </for>
+                <output expression="barisTeks" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

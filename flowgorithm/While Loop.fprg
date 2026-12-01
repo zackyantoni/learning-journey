@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="While Loop"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-08-27 07:16:34 PM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMDgtMjc7MDc6MDI6NDIgUE07MjA2NQ=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMDgtMjc7MDc6MTY6MzQgUE07MTsyMTc5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="angka" type="Integer" array="False" size=""/>
+            <input variable="angka"/>
+            <while expression="angka &lt;&gt; 0">
+                <input variable="angka"/>
+                <output expression="angka" newline="True"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

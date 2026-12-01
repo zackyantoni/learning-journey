@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="sales dan komisi"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-23 11:35:07 AM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMDktMjM7MTA6NTc6MzQgQU07MjA1Mg=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMDktMjM7MTE6MzU6MDcgQU07MTsyMTU3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="salesName" type="String" array="False" size=""/>
+            <declare name="komisi" type="Real" array="False" size=""/>
+            <declare name="penjualan" type="Integer" array="False" size=""/>
+            <output expression="&quot;Masukkan nama sales&quot;" newline="True"/>
+            <input variable="salesName"/>
+            <output expression="&quot;Masukkan jumlah penjualan&quot;" newline="True"/>
+            <input variable="penjualan"/>
+            <output expression="&quot;nama sales :&quot; &amp; salesName &amp; &quot; jumlah penjualan :&quot; &amp; penjualan" newline="True"/>
+            <assign variable="komisi" expression="penjualan * 006"/>
+            <output expression="&quot;nama sales :&quot; &amp; &quot; Jumlah komisi :&quot; &amp; komisi" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

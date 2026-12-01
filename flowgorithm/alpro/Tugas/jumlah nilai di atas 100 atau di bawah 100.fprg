@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="jumlah nilai di atas 100 atau di bawah 100"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-02 04:14:02 PM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMTAtMDI7MDc6NTQ6MTEgQU07MjAzOQ=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMTAtMDI7MDQ6MTQ6MDIgUE07NDsyMTU4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="input1, input2, input3, input4, input5, input6, input7, jumlahNilai" type="Integer" array="False" size=""/>
+            <output expression="&quot;Masukkan Nilai ke 1 sampai Nilai ke 7 secara urut&quot;" newline="True"/>
+            <output expression="&quot;Nilai ke 1: &quot;" newline="True"/>
+            <input variable="input1"/>
+            <output expression="&quot;Nilai ke 2: &quot;" newline="True"/>
+            <input variable="input2"/>
+            <output expression="&quot;Nilai ke 3: &quot;" newline="True"/>
+            <input variable="input3"/>
+            <output expression="&quot;Nilai ke 4: &quot;" newline="True"/>
+            <input variable="input4"/>
+            <output expression="&quot;Nilai ke 5: &quot;" newline="True"/>
+            <input variable="input5"/>
+            <output expression="&quot;Nilai ke 6: &quot;" newline="True"/>
+            <input variable="input6"/>
+            <output expression="&quot;Nilai ke 7: &quot;" newline="True"/>
+            <input variable="input7"/>
+            <assign variable="jumlahNilai" expression="input1 + input2 + input3+ input4 + input5 + input6 + input7"/>
+            <output expression="&quot;jumlah semua nilai: &quot; &amp; jumlahNilai" newline="True"/>
+            <if expression="jumlahNilai &gt; 100">
+                <then>
+                    <output expression="&quot;jumlah semua nilai di atas 100&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="jumlahNilai &lt; 100">
+                        <then>
+                            <output expression="&quot;jumlah semua nilai di bawah 100&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;jumlah semua nilai tepat 100&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

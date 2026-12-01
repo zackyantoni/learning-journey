@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="formasi bola 10"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-02 11:29:03 AM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMTAtMDI7MDg6MjQ6NTcgQU07MjA0Nw=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMTAtMDI7MTE6Mjk6MDMgQU07MjsyMTQ2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="striker, playmaker, gelandang, bek, totalPemain" type="Integer" array="False" size=""/>
+            <output expression="&quot;Masukkan jumlah pemain pada posisi yang diinginkan: &quot;" newline="True"/>
+            <output expression="&quot;Striker: &quot;" newline="True"/>
+            <input variable="striker"/>
+            <output expression="&quot;Playmaker: &quot;" newline="True"/>
+            <input variable="playmaker"/>
+            <output expression="&quot;Gelandang: &quot;" newline="True"/>
+            <input variable="gelandang"/>
+            <output expression="&quot;Bek: &quot;" newline="True"/>
+            <input variable="bek"/>
+            <assign variable="totalPemain" expression="striker + playmaker + gelandang + bek"/>
+            <output expression="&quot;Striker: &quot; &amp; striker &amp; ToChar(10) &amp;&#13;&#10;&quot;Playmaker: &quot; &amp; playmaker &amp; ToChar(10) &amp;&#13;&#10;&quot;Gelandang: &quot; &amp; gelandang &amp; ToChar(10) &amp;&#13;&#10;&quot;Bek: &quot; &amp; bek" newline="True"/>
+            <output expression="&quot;total semua pemain: &quot; &amp; totalPemain" newline="True"/>
+            <if expression="totalPemain == 10">
+                <then>
+                    <output expression="&quot;Formasi Valid&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Formasi tidak Valid&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

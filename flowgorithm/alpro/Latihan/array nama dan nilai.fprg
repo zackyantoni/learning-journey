@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="array nama dan nilai"/>
+        <attribute name="authors" value="zacky"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-04 11:59:59 AM"/>
+        <attribute name="created" value="emFja3k7TVNJOzIwMjYtMTEtMDQ7MTE6NDg6NTIgQU07MjA0NQ=="/>
+        <attribute name="edited" value="emFja3k7TVNJOzIwMjYtMTEtMDQ7MTE6NTk6NTkgQU07MTsyMTYy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nama" type="String" array="True" size="5"/>
+            <declare name="nilai" type="Integer" array="True" size="5"/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <for variable="i" start="0" end="4" direction="inc" step="1">
+                <output expression="&quot;Masukkan nama ke-&quot;&amp;i+1" newline="True"/>
+                <input variable="nama[i]"/>
+            </for>
+            <for variable="i" start="0" end="4" direction="inc" step="1">
+                <output expression="&quot;Masukkan nilai ke-&quot;&amp;i+1" newline="True"/>
+                <input variable="nilai[i]"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

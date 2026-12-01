@@ -1,0 +1,41 @@
+.hello:link {
+    color: red;
+}
+
+.hello:hover {
+    color: green;
+    font-family: impact;
+    font-size: 30px;
+}
+
+.hello:active {
+    font-style: italic;
+}
+
+.hello:visited {
+    color: rgb(0, 21, 255);
+}
+
+
+
+li:nth-child(1) a {
+    color: rgb(165, 159, 42);
+}
+
+li:nth-child(odd) a {
+    color: aqua;
+}
+
+li:nth-child(odd) a:hover {
+    color: rgb(255, 0, 0);
+}
+
+
+/* genap:pake event
+
+first dan last juga bisa
+kelipatan pakai 1n */
+
+p:first-of-type {
+    color: blue;
+}
