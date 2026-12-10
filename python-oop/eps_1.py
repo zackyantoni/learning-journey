@@ -1,7 +1,8 @@
 class Hero:
     pass
 
-hero1 = Hero() # object / instance
+
+hero1 = Hero()  # object / instance
 hero2 = Hero()
 hero3 = Hero()
 

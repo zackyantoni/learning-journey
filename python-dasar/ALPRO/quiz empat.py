@@ -4,11 +4,11 @@ def konversi(umur):
 
 
 def sapa(nama, umur):
-    print(f"Hallo{nama},anda berumur{hasil}")
+    print(f"Hallo {nama}, anda berumur {hasil} hari")
 
 
-umur = int(input("umur"))
-nama = str(input("nama"))
+nama = str(input("nama: "))
+umur = int(input("umur: "))
 
 hasil = (konversi(umur))
 

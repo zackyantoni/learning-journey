@@ -7,7 +7,7 @@ class Hero:
         
 hero1 = Hero("alu",100, 10, 4)
 hero2 = Hero("miya",100, 15, 1)
-hero3 = Hero(";layla",100, 100, 0)
+hero3 = Hero("layla",100, 100, 0)
 
 print(hero1.__dict__)
 print(hero2.__dict__)
